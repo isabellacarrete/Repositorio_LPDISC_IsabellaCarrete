@@ -1,0 +1,7 @@
+D:\Tareas 2026\Gallardo\LigaDelSur\LigaDelSur\bin\Debug\LigaDelSur.exe.config
+D:\Tareas 2026\Gallardo\LigaDelSur\LigaDelSur\bin\Debug\LigaDelSur.exe
+D:\Tareas 2026\Gallardo\LigaDelSur\LigaDelSur\bin\Debug\LigaDelSur.pdb
+D:\Tareas 2026\Gallardo\LigaDelSur\LigaDelSur\obj\Debug\LigaDelSur.csproj.AssemblyReference.cache
+D:\Tareas 2026\Gallardo\LigaDelSur\LigaDelSur\obj\Debug\LigaDelSur.csproj.CoreCompileInputs.cache
+D:\Tareas 2026\Gallardo\LigaDelSur\LigaDelSur\obj\Debug\LigaDelSur.exe
+D:\Tareas 2026\Gallardo\LigaDelSur\LigaDelSur\obj\Debug\LigaDelSur.pdb
